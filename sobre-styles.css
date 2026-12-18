@@ -1,0 +1,311 @@
+/* neste arquivo css, foi criado primeiramente a forma mobile first, para celular Iphone 14 PRO */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fleur De Leah", cursive;
+}
+
+body {
+    background-image: linear-gradient(rgba(242, 245, 249, 0.95), rgba(242, 245, 249, 0.1)), url(./Assets/imagem\ terra.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+
+
+}
+
+p {
+    display: none;
+}
+
+h1 {
+    padding: 20px;
+    text-align: center;
+    font-size: 51px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: black;
+}
+
+h2 {
+    font-size: 51px;
+    padding: 20px;
+    text-align: center;
+}
+
+audio {
+    margin-left: 50px;
+    margin-bottom: 16px;
+    background-color: deeppink;
+    cursor: pointer;
+
+}
+
+label {
+    font-size: 58px;
+    padding: 54px;
+    position: relative;
+    top: 10px;
+}
+
+input {
+    font-size: 24px;
+    text-align: center;
+    margin-left: 78px;
+    border: none;
+    background-color: aquamarine;
+}
+
+button {
+    width: 173px;
+    height: 53px;
+    margin-left: 108px;
+    font-size: 36px;
+    text-align: center;
+    border: none;
+    background-color: blue;
+    color: white;
+}
+
+img {
+    position: relative;
+    bottom: 2860px;
+    width: 70px;
+    margin-left: 15px;
+    animation: girar 10s linear infinite;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+@keyframes girar {
+    from {
+        transform:rotate(0deg);
+    }
+    to {
+        transform:rotate(360deg);
+    }
+}
+
+button::after {
+    content: "";
+    display: block;
+    width: 116px;
+    height: 72px;
+    background: url(./Assets/planeta-terra.png) center/contain no-repeat;
+    position: relative;
+    bottom: 68px;
+    left: 181px;
+    animation: girar 10s linear infinite;
+    border-radius:50%;
+    object-fit:cover;
+
+}
+
+@keyframes girar {
+
+    from {
+        transform:rotate(0deg);
+    }
+
+    to {
+        transform:rotate(360deg);
+    }
+}
+
+
+
+
+
+/* agora o projeto será para galaxy tab s7 */
+
+@media screen and (min-width:767px) {
+
+    body {
+
+        min-height: 100vh;
+    }
+
+    label {
+        position: absolute;
+        font-size: 110px;
+        font-weight: 900;
+        padding: 70px;
+    }
+
+    input {
+        height: 100px;
+        width: 500px;
+        font-size: 70px;
+        font-weight: 900;
+        letter-spacing: 2px;
+    }
+
+    #Pesquisa-id {
+        height: 100px;
+        width: 500px;
+        font-size: 70px;
+        font-weight: 900;
+        letter-spacing: 11px;
+        margin-left: 82px;
+    }
+
+    h1 {
+        position: relative;
+        top: 600px;
+        font-size: 100px;
+        letter-spacing: 5px;
+    }
+
+    h2 {
+        position: relative;
+        font-size: 100px;
+        top: 667px;
+        letter-spacing: 5px;
+    }
+
+    audio {
+        position: static;
+        width: 400px;
+        height: 61px;
+        margin-top: 700px;
+        margin-left: 170px;
+    }
+
+    img {
+        position: absolute;
+        top: 434px;
+        left: 30px;
+        height: 84px;
+        width: 84px;
+        animation: girar 10s linear infinite;
+        border-radius:50%;
+        object-fit: cover;
+    }
+
+        @keyframes girar {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+
+        }
+    
+
+    button::after {
+
+        content: "";
+        display: block;
+        width: 84px;
+        height: 84px;
+        background: url(./Assets/planeta-terra.png) center / contain no-repeat;
+        position: absolute;
+        bottom: 94px;
+        left: 669px;
+        animation: girar 10s linear infinite;
+        border-radius:50%;
+        object-fit: cover;
+    }
+
+    @keyframes girar {
+        to {
+            transform:rotate(0deg);
+        }
+        from {
+            transform:rotate(360deg);
+        }
+    }
+
+    button:hover {
+        
+        opacity: 0.5;
+    }
+
+    button:active {
+
+        opacity: 0.1;
+    }
+
+
+
+}
+
+/* agora por ultimo e nao menos importante, a versao para computador DELL LATITUDE */
+
+@media screen and (min-width: 1440px) {
+
+p {
+    display: block;
+    font-size: 78px;
+    text-align: center;
+    padding: 20px;
+    margin-top: 450px;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+label {
+    position: absolute;
+    padding: 20px;
+    left: 355px;
+    font-size: 124px;
+    letter-spacing: 3px;
+}
+
+input {
+    position: relative;
+    right: 406px;
+    letter-spacing: 4px;
+}
+
+#Pesquisa-id {
+    position: absolute;
+    top: 238px;
+    left: 362px;
+}
+
+img {
+    position: absolute;
+    top: 42px;
+    left: 134px;
+    width: 138px;
+    height: 160px;
+}
+
+button::after {
+    position: relative;
+        bottom: 300px;
+        left: 400px;
+        width: 138px;
+        height: 160px;
+}
+
+span {
+    color:green;
+}
+
+h1 {
+    position: relative;
+    top: 190px;
+    font-size: 78px;
+    padding: 20px;
+    letter-spacing: 5px;
+}
+
+h2 {
+    position: relative;
+    top: 240px;
+    font-size: 78px;
+    padding: 20px;
+    letter-spacing: 5px;
+}
+
+audio {
+    position: relative;
+    left: 330px;
+}
